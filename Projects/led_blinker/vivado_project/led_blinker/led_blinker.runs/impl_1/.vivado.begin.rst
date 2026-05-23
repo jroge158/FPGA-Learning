@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Work Account" Host="DESKTOP-5TR3T9M" Pid="19380" HostCore="16" HostMemory="033443168256">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Work Account" Host="DESKTOP-5TR3T9M" Pid="8548" HostCore="16" HostMemory="033443168256">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Work Account" Host="DESKTOP-5TR3T9M" Pid="14656" HostCore="16" HostMemory="033443168256">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="Work Account" Host="DESKTOP-5TR3T9M" Pid="32500" HostCore="16" HostMemory="033443168256">
+    </Process>
+</ProcessHandle>
